@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "learning-android",
+    "slug": "learning-android",
+    "version": "1.0.0",
+    "orientation": "portrait",
+  "icon": "./components/assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+  "image": "./components/assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+  "foregroundImage": "./components/assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+  "favicon": "./components/assets/favicon.png"
+    }
+  }
+}
